@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: darkgray;
+}
+
+#regForm {
+  background-color: white;
+  margin: 100px auto;
+  padding: 40px;
+  width: 70%;
+  min-width: 300px;
+}
+
+h1 {
+  text-align: center;
+}
+
+input:not(.checkbox) {
+  padding: 10px;
+  width: 100%;
+  font-size: 17px;
+  border: 1px solid #aaa;
+  outline: none;
+
+  &.invalid {
+    background-color: #ffdddd;
+  }
+
+  &:focus{
+    border: 1px solid paleturquoise;
+    outline: none;
+  }
+}
+
+.tab {
+  display: none;
+}
+
+button {
+  background-color: #04aa6d;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+#prevBtn {
+  background-color: #bbb;
+}
+
+.step {
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border: none;
+  border-radius: 50%;
+  display: inline-block;
+  opacity: 0.5;
+
+  &.active {
+    opacity: 1;
+  }
+
+  &.finish {
+    background-color: #04aa6d;
+  }
+}
+
+.controlContainer {
+  overflow: auto;
+}
+
+.controlBtn {
+  float: right;
+}
+
+.trackProgress {
+  text-align: center;
+  margin-top: 40px;
+}
